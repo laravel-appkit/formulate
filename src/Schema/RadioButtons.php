@@ -4,7 +4,8 @@ namespace AppKit\Formulate\Schema;
 
 use Illuminate\View\ComponentAttributeBag;
 
-class RadioButtons extends Input {
+class RadioButtons extends Input
+{
     public $component = 'formulate::checkables';
 
     public $options = [];

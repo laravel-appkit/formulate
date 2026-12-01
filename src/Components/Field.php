@@ -3,7 +3,6 @@
 namespace AppKit\Formulate\Components;
 
 use AppKit\Formulate\Facades\Formulate;
-use Illuminate\Support\Facades\Log;
 use Illuminate\View\Component;
 
 class Field extends Component

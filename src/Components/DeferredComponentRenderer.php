@@ -3,12 +3,8 @@
 namespace AppKit\Formulate\Components;
 
 use AppKit\UI\Components\Button;
-use AppKit\UI\Components\Alert;
 use AppKit\UI\Components\Modal;
-use Illuminate\Support\Str;
-use Illuminate\Support\ViewErrorBag;
 use Illuminate\View\Component;
-use Illuminate\View\ComponentAttributeBag;
 
 /** @package AppKit\Formulate\Components */
 class DeferredComponentRenderer extends Component
@@ -57,7 +53,7 @@ class DeferredComponentRenderer extends Component
                             $html = strtoupper($html);
 
                             return $html;
-                        })
+                        }),
                 ]);
         };
     }

@@ -14,7 +14,6 @@ use AppKit\UI\Components\Form as UIForm;
 use AppKit\UI\Components\Input;
 use AppKit\UI\Facades\UI;
 use Illuminate\Database\Eloquent\Model;
-use Illuminate\Support\Facades\Log;
 use Illuminate\View\Component;
 
 class Form extends Component

@@ -2,10 +2,10 @@
 
 namespace AppKit\Formulate\Schema;
 
-use AppKit\UI\Components\Alert;
 use Illuminate\Support\HtmlString;
 
-class Component {
+class Component
+{
     private $component;
 
     public function __construct(public $componentName, $options = [])

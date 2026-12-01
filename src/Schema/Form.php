@@ -6,7 +6,8 @@ use AppKit\Formulate\Facades\Formulate;
 use Closure;
 use Illuminate\View\ComponentAttributeBag;
 
-class Form {
+class Form
+{
     /**
      * The fields that are in the form
      *
@@ -25,7 +26,8 @@ class Form {
 
     public $data = null;
 
-    protected function addField($type, $name) {
+    protected function addField($type, $name)
+    {
         $field = new $type($name);
 
         return tap($field, function ($field) {
@@ -33,7 +35,8 @@ class Form {
         });
     }
 
-    public function getRules() {
+    public function getRules()
+    {
         $rules = [];
 
         foreach ($this->fields as $field) {
@@ -51,11 +54,13 @@ class Form {
         ]);
     }
 
-    public function setData($data) {
+    public function setData($data)
+    {
         Formulate::populateFormData($data);
     }
 
-    public function component($component, $options = []) {
+    public function component($component, $options = [])
+    {
         if ($options instanceof Closure) {
             $options = value($options);
         }

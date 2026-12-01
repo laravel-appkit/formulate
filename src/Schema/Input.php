@@ -5,8 +5,8 @@ namespace AppKit\Formulate\Schema;
 use Illuminate\Support\HtmlString;
 use Illuminate\View\ComponentAttributeBag;
 
-class Input {
-
+class Input
+{
     public $label = '';
 
     public $component = 'formulate::input';
@@ -18,19 +18,22 @@ class Input {
 
     }
 
-    public function label($label) {
+    public function label($label)
+    {
         $this->label = $label;
 
         return $this;
     }
 
-    public function required() {
+    public function required()
+    {
         $this->rules[] = 'required';
 
         return $this;
     }
 
-    public function rules($rules) {
+    public function rules($rules)
+    {
         $this->rules = array_merge($this->rules, $rules);
 
         return $this;

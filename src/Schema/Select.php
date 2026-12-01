@@ -4,7 +4,8 @@ namespace AppKit\Formulate\Schema;
 
 use Illuminate\View\ComponentAttributeBag;
 
-class Select extends Input {
+class Select extends Input
+{
     public $component = 'formulate::select';
 
     public $options = [];

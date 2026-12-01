@@ -6,7 +6,8 @@ use Illuminate\View\Component;
 
 class SchemaRenderer extends Component
 {
-    public function __construct(public $schema) {
+    public function __construct(public $schema)
+    {
 
     }
 
